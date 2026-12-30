@@ -1,0 +1,68 @@
+<DrawingGroup xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+  <!-- Transparent canvas, diffuse ambient shadow -->
+  <GeometryDrawing Geometry="M0,0 L256,0 256,256 0,256Z" Brush="Transparent"/>
+  <GeometryDrawing>
+    <GeometryDrawing.Geometry><EllipseGeometry Center="128,222" RadiusX="105" RadiusY="18"/></GeometryDrawing.Geometry>
+    <GeometryDrawing.Brush><RadialGradientBrush RadiusX=".5" RadiusY=".5"><GradientStop Color="#400B2C55" Offset="0"/><GradientStop Color="#160B2C55" Offset=".55"/><GradientStop Color="#000B2C55" Offset="1"/></RadialGradientBrush></GeometryDrawing.Brush>
+  </GeometryDrawing>
+  <!-- Lower drive, recessed dark base and side thickness -->
+  <GeometryDrawing Geometry="M40,107 Q24,107 21,123 L21,175 Q21,188 31,195 Q37,200 50,200 L208,200 Q231,200 233,179 L233,126 Q231,110 213,108Z">
+    <GeometryDrawing.Brush><LinearGradientBrush StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#236F99" Offset="0"/><GradientStop Color="#154F82" Offset=".48"/><GradientStop Color="#0C355F" Offset="1"/></LinearGradientBrush></GeometryDrawing.Brush>
+  </GeometryDrawing>
+  <GeometryDrawing Geometry="M24,130 Q27,139 43,141 L211,141 Q228,141 231,131 L231,176 Q230,192 212,195 L44,195 Q24,194 24,175Z">
+    <GeometryDrawing.Brush><LinearGradientBrush StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#147CA3" Offset="0"/><GradientStop Color="#17628E" Offset=".52"/><GradientStop Color="#103C70" Offset="1"/></LinearGradientBrush></GeometryDrawing.Brush>
+  </GeometryDrawing>
+  <GeometryDrawing Geometry="M24,140 Q30,145 44,145 L210,145 Q227,145 231,139">
+    <GeometryDrawing.Pen><Pen Brush="#A679D0E8" Thickness="2.5" StartLineCap="Round" EndLineCap="Round"/></GeometryDrawing.Pen>
+  </GeometryDrawing>
+  <GeometryDrawing Geometry="M41,160 Q41,156 46,156 L109,156 Q114,156 114,161 L114,166 Q114,170 109,170 L46,170 Q41,170 41,166Z">
+    <GeometryDrawing.Brush><LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#143950" Offset="0"/><GradientStop Color="#1B5370" Offset=".7"/><GradientStop Color="#2F89A5" Offset="1"/></LinearGradientBrush></GeometryDrawing.Brush>
+  </GeometryDrawing>
+  <GeometryDrawing Geometry="M46,161 L80,161"><GeometryDrawing.Pen><Pen Brush="#70BDD4" Thickness="2.8" StartLineCap="Round" EndLineCap="Round"/></GeometryDrawing.Pen></GeometryDrawing>
+  <GeometryDrawing><GeometryDrawing.Geometry><EllipseGeometry Center="201,163" RadiusX="6.4" RadiusY="6.4"/></GeometryDrawing.Geometry><GeometryDrawing.Brush><RadialGradientBrush GradientOrigin=".35,.25"><GradientStop Color="#D5FBF4" Offset="0"/><GradientStop Color="#4AE5C3" Offset=".45"/><GradientStop Color="#08A6A9" Offset="1"/></RadialGradientBrush></GeometryDrawing.Brush></GeometryDrawing>
+  <!-- Upper drive: beveled perimeter, luminous frosted glass top -->
+  <GeometryDrawing Geometry="M58,31 Q47,31 39,40 L26,58 Q21,64 21,78 L21,112 Q21,130 39,134 L215,134 Q234,132 234,114 L234,77 Q234,66 226,57 L204,39 Q195,31 183,31Z">
+    <GeometryDrawing.Brush><LinearGradientBrush StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#4AC6DC" Offset="0"/><GradientStop Color="#137CAB" Offset=".53"/><GradientStop Color="#064D84" Offset="1"/></LinearGradientBrush></GeometryDrawing.Brush>
+  </GeometryDrawing>
+  <GeometryDrawing Geometry="M58,31 Q48,31 40,40 L27,59 Q23,65 26,71 Q30,78 44,80 L211,80 Q225,79 230,72 Q232,66 226,59 L204,39 Q196,31 183,31Z">
+    <GeometryDrawing.Brush><LinearGradientBrush StartPoint=".1,0" EndPoint="1,1"><GradientStop Color="#D5F8F8" Offset="0"/><GradientStop Color="#8CDEEB" Offset=".29"/><GradientStop Color="#4CB8DC" Offset=".69"/><GradientStop Color="#248EBF" Offset="1"/></LinearGradientBrush></GeometryDrawing.Brush>
+  </GeometryDrawing>
+  <GeometryDrawing Geometry="M58,35 L182,35 Q195,35 200,42 L220,60 Q227,67 223,71">
+    <GeometryDrawing.Pen><Pen Brush="#B4F9FEFF" Thickness="2.8" StartLineCap="Round" EndLineCap="Round"/></GeometryDrawing.Pen>
+  </GeometryDrawing>
+  <GeometryDrawing Geometry="M24,72 Q29,82 44,83 L211,83 Q226,83 233,73 L233,113 Q232,130 215,132 L43,132 Q23,131 23,113Z">
+    <GeometryDrawing.Brush><LinearGradientBrush StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#42B7D1" Offset="0"/><GradientStop Color="#1D91BA" Offset=".42"/><GradientStop Color="#17659F" Offset="1"/></LinearGradientBrush></GeometryDrawing.Brush>
+  </GeometryDrawing>
+  <GeometryDrawing Geometry="M25,75 Q30,83 44,84 L210,84 Q226,84 231,77">
+    <GeometryDrawing.Pen><Pen Brush="#D9F1FFFF" Thickness="2.5" StartLineCap="Round" EndLineCap="Round"/></GeometryDrawing.Pen>
+  </GeometryDrawing>
+  <!-- Recessed slot: an arrangement cue rather than a literal drawer icon -->
+  <GeometryDrawing Geometry="M42,101 Q42,96 47,96 L122,96 Q127,96 127,101 L127,108 Q127,112 122,112 L47,112 Q42,112 42,108Z">
+    <GeometryDrawing.Brush><LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#195A7A" Offset="0"/><GradientStop Color="#1E6E92" Offset=".63"/><GradientStop Color="#45AACC" Offset="1"/></LinearGradientBrush></GeometryDrawing.Brush>
+  </GeometryDrawing>
+  <GeometryDrawing Geometry="M47,102 L91,102 M97,102 L112,102"><GeometryDrawing.Pen><Pen Brush="#93E1EC" Thickness="2.7" StartLineCap="Round" EndLineCap="Round"/></GeometryDrawing.Pen></GeometryDrawing>
+  <GeometryDrawing><GeometryDrawing.Geometry><EllipseGeometry Center="201,104" RadiusX="7" RadiusY="7"/></GeometryDrawing.Geometry><GeometryDrawing.Brush><RadialGradientBrush GradientOrigin=".3,.25"><GradientStop Color="#ECFFFA" Offset="0"/><GradientStop Color="#96F3D9" Offset=".32"/><GradientStop Color="#38D1B9" Offset=".7"/><GradientStop Color="#1398A2" Offset="1"/></RadialGradientBrush></GeometryDrawing.Brush></GeometryDrawing>
+  <!-- Fine dimensional top accents, no text or stock glyph -->
+  <GeometryDrawing Geometry="M67,51 Q67,48 72,48 L143,48 Q149,48 152,51 L162,61 Q164,64 158,64 L68,64 Q61,64 63,60Z">
+    <GeometryDrawing.Brush><LinearGradientBrush StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#A7F5FFFF" Offset="0"/><GradientStop Color="#248CE2F0" Offset="1"/></LinearGradientBrush></GeometryDrawing.Brush>
+  </GeometryDrawing>
+  <GeometryDrawing Geometry="M73,55 L126,55 M133,55 L142,55">
+    <GeometryDrawing.Pen><Pen Brush="#D8F5FCFF" Thickness="2.1" StartLineCap="Round" EndLineCap="Round"/></GeometryDrawing.Pen>
+  </GeometryDrawing>
+  <!-- Signature cleaning sweep. Deep lower edge and mint-to-azure highlight. -->
+  <GeometryDrawing Geometry="M36,188 C64,209 128,223 177,205 C220,189 242,163 235,136 C248,154 250,180 235,198 C208,232 151,245 98,229 C72,221 49,208 36,188Z">
+    <GeometryDrawing.Brush><LinearGradientBrush StartPoint=".05,1" EndPoint=".9,0"><GradientStop Color="#1688C7" Offset="0"/><GradientStop Color="#13A6BA" Offset=".38"/><GradientStop Color="#35D3CB" Offset=".73"/><GradientStop Color="#B2F9DD" Offset="1"/></LinearGradientBrush></GeometryDrawing.Brush>
+    <GeometryDrawing.Pen><Pen Brush="#A8167190" Thickness="1.2" LineJoin="Round"/></GeometryDrawing.Pen>
+  </GeometryDrawing>
+  <GeometryDrawing Geometry="M52,201 C89,224 145,233 191,211 C221,196 239,175 240,151">
+    <GeometryDrawing.Pen><Pen Thickness="2.8" StartLineCap="Round" EndLineCap="Round"><Pen.Brush><LinearGradientBrush StartPoint="0,1" EndPoint="1,0"><GradientStop Color="#12FFFFFF" Offset="0"/><GradientStop Color="#BCDBFFF9" Offset=".62"/><GradientStop Color="#F0EBFFF9" Offset="1"/></LinearGradientBrush></Pen.Brush></Pen></GeometryDrawing.Pen>
+  </GeometryDrawing>
+  <!-- Small, intentional polished glint -->
+  <GeometryDrawing Geometry="M217,9 C220,23 227,29 241,32 C227,35 220,41 217,55 C214,41 207,35 193,32 C207,29 214,23 217,9Z">
+    <GeometryDrawing.Brush><LinearGradientBrush StartPoint=".1,0" EndPoint="1,1"><GradientStop Color="#F0FFFA" Offset="0"/><GradientStop Color="#8AEBD9" Offset=".35"/><GradientStop Color="#26B3CD" Offset="1"/></LinearGradientBrush></GeometryDrawing.Brush>
+    <GeometryDrawing.Pen><Pen Brush="#BC48BFC8" Thickness="1.3" LineJoin="Round"/></GeometryDrawing.Pen>
+  </GeometryDrawing>
+  <GeometryDrawing Geometry="M217,17 Q220,28 232,32 Q220,34 217,44 Q214,34 203,32 Q214,29 217,17Z" Brush="#E3FFFFFF"/>
+  <GeometryDrawing><GeometryDrawing.Geometry><EllipseGeometry Center="239,62" RadiusX="3.5" RadiusY="3.5"/></GeometryDrawing.Geometry><GeometryDrawing.Brush><RadialGradientBrush><GradientStop Color="#D8FFF0" Offset="0"/><GradientStop Color="#33C8D0" Offset="1"/></RadialGradientBrush></GeometryDrawing.Brush></GeometryDrawing>
+</DrawingGroup>
+

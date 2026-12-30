@@ -1,0 +1,7 @@
+.DS_Store
+__MACOSX/
+**/build/
+**/dist/
+*.log
+*.local
+protected-paths.txt
